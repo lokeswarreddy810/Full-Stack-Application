@@ -49,7 +49,7 @@ The objective of this assignment is to build and extend a FastAPI backend into a
 - Update Doctor
 - Delete Doctor
 - Filter Doctors by Specialization
-- Activate / Deactivate Doctor
+- Activate (or) Deactivate Doctor
 
 ### 🧑‍🤝‍🧑 Patient Module
 - Create Patient
