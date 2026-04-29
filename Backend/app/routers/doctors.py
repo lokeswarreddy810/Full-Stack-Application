@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 from app.database import SessionLocal
 from app.auth import verify_token
 from app import models, schemas
-import pandas as pd
+
 
 router = APIRouter(prefix="/doctors",tags=["Doctors"], dependencies=[Depends(verify_token)])
 
